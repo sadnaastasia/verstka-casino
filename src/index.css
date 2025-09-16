@@ -1,0 +1,14 @@
+@font-face {
+  font-family: 'Halvar Breitschrift';
+  src: url('./fonts/HalvarBreit-Bd.woff2');
+}
+
+@font-face {
+  font-family: 'Halvar Mittelschrift';
+  src: url('./fonts/HalvarMittel-Rg.woff2');
+}
+
+body {
+  padding: 0;
+  margin: 0;
+}
