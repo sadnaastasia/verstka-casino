@@ -12,6 +12,7 @@
   background-size: cover;
   background-repeat: no-repeat;
   background-position: right;
+  background-size: 100% 100%;
   height: 440px;
 }
 
@@ -39,6 +40,7 @@
 .main-info_container {
   background-color: #0f0a2d;
   background-image: url(../bg-pattern.png);
+  background-size: cover;
   padding: 60px 160px;
   display: flex;
   flex-direction: column;
@@ -159,7 +161,6 @@
 
 @media (max-width: 1000px) {
   .signboard_big-text {
-    padding-top: 50px;
     padding-left: 50px;
   }
 
@@ -197,6 +198,8 @@
   .instruction_elem {
     padding-top: 16px;
     padding-bottom: 16px;
+    font-size: 15px;
+    padding: 12px;
   }
 
   .main-button {
